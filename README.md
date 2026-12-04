@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name: Abhilash B | | **Reg. No.: 26017628 | |
+| **Name:  Ratnapala P | | **Reg. No.: 212225100037 | |
 |---|---|---|---|
-| **Date: 30/11/2026 | | **Batch / Section: 26ODJ082 | |
+
 
 ---
 
